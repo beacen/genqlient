@@ -1,5 +1,5 @@
 
-# pidisplayworker
+# WIMM
 
 
 This is the SMART technical documentation, hosted at
