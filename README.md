@@ -1,5 +1,5 @@
 
-# crwn
+# succotash
 
 
 This is the SMART technical documentation, hosted at
